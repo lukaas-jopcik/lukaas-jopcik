@@ -19,27 +19,27 @@
 <br />
 
 <p align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="Six stages from brief to product: Problem, Spec, Design, Build, Verify, Ship. Most PM roles cover the first two. I cover all six." />
+  <img src="assets/range.svg" width="100%" alt="Six stages from brief to product: Problem, Spec, Design, Build, Verify, Ship. Most PM roles cover the first two. I cover all six." />
 </p>
 
 <br />
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🧭 Product</h3>
-      I start from the problem and the person who has it. Scope, priorities and acceptance criteria are written before any code, so the build has something to be measured against.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤖 Agents</h3>
-      I run teams of AI agents the way a lead runs a squad: clear briefs, separate roles for planning, building and review, and checks that must pass before anything moves on.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🚀 Build</h3>
-      I ship the thing myself. Web apps, native Mac apps, CLIs and automations, taken to real users and kept running after the launch.
-    </td>
-  </tr>
-</table>
+<h3 align="center">Where it comes from</h3>
+
+<p align="center">
+  Product work in a large media house by day, my own studio and open source the rest of the time.<br />
+  Different scale, different constraints, the same loop: a clear brief, agents that build, checks that must pass, a release.
+</p>
+
+<p align="center">
+  <img src="assets/worlds.svg" width="100%" alt="Three places, one way of working: a media house, my own studio and open source." />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="assets/map.svg" width="100%" alt="Everything I work with, in eight groups: product, AI and agents, web, backend and data, mobile and desktop, games, media, ship and run." />
+</p>
 
 <br />
 
@@ -57,13 +57,6 @@
 </table>
 
 <br />
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-</p>
 
 <p align="center">
   <sub>Want to talk about AI agents, product work, or building something from a single sentence? Message me on LinkedIn.</sub>
