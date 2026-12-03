@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Lukáš Jopčík, AI Product Builder. From the brief to the finished product." />
+  <img src="assets/hero.png" width="100%" alt="Lukáš Jopčík, AI Product Builder. From the brief to the finished product." />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/lukáš-jopčík-087064223"><img src="https://img.shields.io/badge/LinkedIn-Lukáš_Jopčík-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Co--founder-iBuildToday-7C5CFF?style=for-the-badge" alt="Co-founder of iBuildToday" />
-  <img src="https://img.shields.io/badge/Based_in-Slovakia-22C7A1?style=for-the-badge" alt="Based in Slovakia" />
+  <a href="https://linkedin.com/in/lukáš-jopčík-087064223"><img src="https://img.shields.io/badge/LinkedIn-Lukáš_Jopčík-060606?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Co--founder-iBuildToday-FF6A1F?style=for-the-badge" alt="Co-founder of iBuildToday" />
+  <img src="https://img.shields.io/badge/Based_in-Slovakia-060606?style=for-the-badge" alt="Based in Slovakia" />
 </p>
 
 <h3 align="center">I'm not only a product manager. I'm an AI product builder.</h3>
@@ -19,7 +19,7 @@
 <br />
 
 <p align="center">
-  <img src="assets/range.svg" width="100%" alt="Six stages from brief to product: Problem, Spec, Design, Build, Verify, Ship. Most PM roles cover the first two. I cover all six." />
+  <img src="assets/range.png" width="100%" alt="Six stages from brief to product: Problem, Spec, Design, Build, Verify, Ship. Most PM roles cover the first two. I cover all six." />
 </p>
 
 <br />
@@ -32,13 +32,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/worlds.svg" width="100%" alt="Three places, one way of working: a media house, my own studio and open source." />
+  <img src="assets/worlds.png" width="100%" alt="Three places, one way of working: a media house, my own studio and open source." />
 </p>
 
 <br />
 
 <p align="center">
-  <img src="assets/map.svg" width="100%" alt="Everything I work with, in eight groups: product, AI and agents, web, backend and data, mobile and desktop, games, media, ship and run." />
+  <img src="assets/map.png" width="100%" alt="Everything I work with, in eight groups: product, AI and agents, web, backend and data, mobile and desktop, games, media, ship and run." />
 </p>
 
 <br />
