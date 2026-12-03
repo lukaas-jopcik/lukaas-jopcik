@@ -1,38 +1,70 @@
-# Lukáš Jopčík
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Lukáš Jopčík, AI Product Builder. From the brief to the finished product." />
+</p>
 
-**Product manager and co-founder of iBuildToday. Based in Slovakia.**
+<p align="center">
+  <a href="https://linkedin.com/in/lukáš-jopčík-087064223"><img src="https://img.shields.io/badge/LinkedIn-Lukáš_Jopčík-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Co--founder-iBuildToday-7C5CFF?style=for-the-badge" alt="Co-founder of iBuildToday" />
+  <img src="https://img.shields.io/badge/Based_in-Slovakia-22C7A1?style=for-the-badge" alt="Based in Slovakia" />
+</p>
 
-> You write one sentence, my AI team does the rest.
+<h3 align="center">I'm not only a product manager. I'm an AI product builder.</h3>
 
-I'm a product manager who ships. Most of my work now runs through teams of AI agents: I write the brief, they plan, build, test and review, and I decide what goes out. Doing that every day taught me more about products than any framework did, and it left me with a pile of tools I needed and nobody had built. The useful ones are public below.
+<p align="center">
+  A PM usually hands the spec to someone else and waits.<br />
+  I take the same idea through design, code, tests and release, with a team of AI agents doing the work beside me.<br />
+  <b>You write one sentence, my AI team does the rest.</b>
+</p>
 
-I still believe what I wrote here first: the best PMs of the next five years will be the ones who understand AI deeply, not just use it.
+<br />
 
-## What I've built
+<p align="center">
+  <img src="assets/pipeline.svg" width="100%" alt="Six stages from brief to product: Problem, Spec, Design, Build, Verify, Ship. Most PM roles cover the first two. I cover all six." />
+</p>
 
-| Project | What it is |
-|:--|:--|
-| **[Claude Island](https://github.com/lukaas-jopcik/claude-island)** | A Dynamic Island for Claude Code on the Mac. Questions, permission requests, finished runs and task queues appear in the notch, so many sessions can run at once without babysitting a terminal. Swift, SwiftUI. |
-| **[dev-mem](https://github.com/lukaas-jopcik/dev-mem)** | Persistent memory for Claude Code. It brings the last sessions, recent decisions and learnings into every new session, so you stop explaining your stack again. Python. |
-| **[Pebl](https://github.com/lukaas-jopcik/pebl)** | AI collaboration intelligence. AI tools measure their own performance; Pebl gives the person the same kind of feedback on how they work with agents. Local-first, in product definition. |
-| **[built in the open](https://github.com/lukaas-jopcik/built-in-the-open)** | Weekly AI-agent experiments run by an autonomous engine. Each one ships with the plan, the build log, a skeptical evaluation and the real dollar cost, including the ones that did not work. |
-| **[claude-code-flow](https://github.com/lukaas-jopcik/claude-code-flow)** | My Claude Code setup as an installable plugin marketplace: agents, skills and hooks, plus notes on when to use what. Written in Slovak for my colleagues. |
+<br />
 
-## How I work
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🧭 Product</h3>
+      I start from the problem and the person who has it. Scope, priorities and acceptance criteria are written before any code, so the build has something to be measured against.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 Agents</h3>
+      I run teams of AI agents the way a lead runs a squad: clear briefs, separate roles for planning, building and review, and checks that must pass before anything moves on.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🚀 Build</h3>
+      I ship the thing myself. Web apps, native Mac apps, CLIs and automations, taken to real users and kept running after the launch.
+    </td>
+  </tr>
+</table>
 
-- **Start with the cheapest thing that can answer.** Escalate to bigger models and more agents only when it is not enough.
-- **Real numbers or it did not happen.** Every experiment gets a measured result and a cost, and negative results get published too.
-- **Agents do the work, people own the decisions.** Review, verification and the final call stay with a human.
-- **Build the tool when the pain repeats.** Everything above started as something that annoyed me twice.
+<br />
 
-## What I'm exploring
+<h3 align="center">How I work</h3>
 
-- How a small team changes when each person leads their own team of agents
-- Memory, context and feedback loops that make agents better on the tenth run than on the first
-- Where AI creates real product value and where it is only a demo
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Cheapest thing first.</b><br />Start with the smallest model and the fewest agents that can answer. Escalate only when that is not enough.</td>
+    <td width="50%" valign="top"><b>Real numbers or it did not happen.</b><br />Every experiment gets a measured result and a cost. The ones that failed get published too.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Agents do the work, people own the decisions.</b><br />Review, verification and the final call stay with a human.</td>
+    <td width="50%" valign="top"><b>Build the tool when the pain repeats.</b><br />If something annoys me twice, it becomes a product.</td>
+  </tr>
+</table>
 
-## Let's connect
+<br />
 
-Happy to talk about AI agents, product work, or any of the projects above.
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lukáš_Jopčík-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/lukáš-jopčík-087064223)
+<p align="center">
+  <sub>Want to talk about AI agents, product work, or building something from a single sentence? Message me on LinkedIn.</sub>
+</p>
